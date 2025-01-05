@@ -12,7 +12,7 @@ Chip RAM: 512 Kb
 Fast RAM: 0 Kb
 Slow RAM: 512 Kb
 
-With this configuration it should be possible to all Amiga models / configurations that have the OCS (Original Chipset) as they all use 1 MB or less of RAM.  Except the A2500 which uses a different CPU and Amiga CDTV which uses a CD-ROM drive.
+With this configuration it should be possible to configure all Amiga models / configurations that have the OCS (Original Chipset) as they all use 1 MB or less of RAM.  Except the A2500 which uses a different CPU and Amiga CDTV which uses a CD-ROM drive.
 I.e. Amiga 1000, A2000, A500
 
 **Development Approach:**
