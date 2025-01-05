@@ -5,6 +5,20 @@ Broken up into three (3) phases.
 
 ## Outcomes:
 
+Amiga A500 configuration:
+
+CPU: 68000
+
+Chipset: OCS-A500
+
+Chip RAM: 512 kB
+
+Fast RAM: 0 Kb
+
+Slow RAM: 512 Kb
+
+
+
 
 
 With this configuration it should be possible to configure all Amiga models / configurations that have the OCS (Original Chipset) as they all use 1 MB or less of RAM.  Except the A2500 which uses a different CPU and Amiga CDTV which uses a CD-ROM drive.
