@@ -68,7 +68,7 @@ If FPGA models of these become available, then it may be possible to incorporate
 
 **Stage 1:**
 * Use of the 68020 CPU.  Note: The original Amigas shipped with an "economy" / reduced version of the 68020.  The MiSTer Amiga Core does not include this CPU.
-* Enhancement to how thee Mega 65 memory is used.  A1200 and CD32 shipped with 2 Mb of RAM, may need to change the use of RAM on the Mega65 FPGA to accommodate this.  To be determined.
+* Enhancement to how the Mega 65 memory is used.  A1200 and CD32 shipped with 2 Mb of RAM, may need to change the use of RAM on the Mega65 FPGA to accommodate this.  To be determined.
 
 **Stage 2:**
 * Virtual CD-ROM drive.   Required for the CD32.  But maybe also useful for other Amiga models.
